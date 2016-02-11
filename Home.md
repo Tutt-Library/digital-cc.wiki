@@ -1,1 +1,8 @@
-Welcome to the digitial-cc wiki!
+## Digital CC Documentation Home
+
+### Installing
+
+### Running
+
+### Trouble-shooting
+
