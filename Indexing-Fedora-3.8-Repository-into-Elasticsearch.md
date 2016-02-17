@@ -21,4 +21,5 @@ Started indexing collection coccc:root at 2016-02-17T22:11:08.018396
 .
 .
 .
+Indexing done coccc:root at 2016-02-17T22:39:26.152896, total object 11 total time 28.3
 </pre>
