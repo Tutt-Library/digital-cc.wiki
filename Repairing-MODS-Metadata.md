@@ -47,4 +47,4 @@ def repair_setup():
         pid_list,
         geo_subject_path,
         "Colorado Springs, Colo.",
-        "Colorado Springs, (Colo.)")
+        "Colorado Springs (Colo.)")
