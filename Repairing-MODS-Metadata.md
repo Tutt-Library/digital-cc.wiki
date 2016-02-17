@@ -41,7 +41,7 @@ def repair_setup():
 	import repair.mods as mods
 >>> repair_setup()
 </pre>
-1. Final step is to call the `mods.update_multiple` function with your `pid_list`, xpath, old value, and new value. In this example we are replacing *Colorado Springs, Colo.* with *Colorado Springs, (Colo.)*:
+1. Final step is to call the `mods.update_multiple` function with your `pid_list`, xpath, old value, and new value. In this example we are replacing *Colorado Springs, Colo.* with *Colorado Springs (Colo.)*:
 <pre>
 >>> mods.update_multiple(
         pid_list,
