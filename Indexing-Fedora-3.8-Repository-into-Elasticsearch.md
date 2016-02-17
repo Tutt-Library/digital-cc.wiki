@@ -4,7 +4,7 @@
 def indexer_setup():
 	global sys, es, indexer
 	import sys
-	sys.path.append("E:\\\\2016\\\\dacc-ui\\\\")
+	sys.path.append("C:\\\\digitalcc-ui")
 	import search.indexer
 	indexer = search.indexer.Indexer()
 	es = search.REPO_SEARCH
