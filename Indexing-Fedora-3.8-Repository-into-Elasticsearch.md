@@ -1,10 +1,10 @@
 ## Manual Indexing
-1. Open a Python shell and paste in the following `indexer_setup` Python function, be sure to change the path variable "C:\\digitalcc-ui" to the location of this project.
+1. Open a Python shell and paste in the following `indexer_setup` Python function, be sure to change the path variable "C:\\\\digitalcc-ui" to the location of this project.
 <pre>
 def indexer_setup():
 	global sys, es, indexer
 	import sys
-	sys.path.append("E:\\2016\\dacc-ui\\")
+	sys.path.append("E:\\\\2016\\\\dacc-ui\\\\")
 	import search.indexer
 	indexer = search.indexer.Indexer()
 	es = search.REPO_SEARCH
